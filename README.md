@@ -13,4 +13,4 @@ segunda en `develop-2` (12/10) y la tercera en `develop-3` (13/10), que es la
 versión final. En la tercera introduje una variación pequeña: cuando el género
 viene vacío, `Gender.from` devuelve `Unknown` en vez de `null`.
 
-Vídeo explicativo: [enlace al vídeo]
+Vídeo explicativo: https://youtu.be/Wepz8g2Jiq8
